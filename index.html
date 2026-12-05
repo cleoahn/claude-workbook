@@ -124,6 +124,14 @@ main{max-width:var(--maxw);margin:0 auto;padding:22px 18px 40px}
 .chip{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;
   padding:7px 13px;font-size:.82rem;font-weight:600;color:var(--ink2)}
 .chip em{font-style:normal;color:var(--acc-dk);font-weight:800}
+.hero-when{display:inline-flex;align-items:center;flex-wrap:wrap;gap:6px 12px;max-width:100%;
+  margin-top:18px;padding:11px 16px;background:rgba(255,255,255,.88);border:1px solid var(--line);
+  border-left:4px solid var(--acc);border-radius:12px;font-size:.92rem;font-weight:600;
+  color:var(--ink2);letter-spacing:-.01em;line-height:1.5}
+.hero-when .wk{font-size:.68rem;font-weight:800;letter-spacing:.09em;color:var(--acc-dk);
+  background:var(--acc-soft);border-radius:6px;padding:.22em .55em;line-height:1.2;white-space:nowrap}
+.hero-when strong{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hero-when .dot{color:var(--muted);font-weight:700}
 
 /* ---------- section head ---------- */
 .sec-head{border-bottom:1.5px solid var(--ink);padding-bottom:16px;margin-bottom:26px}
@@ -312,6 +320,8 @@ footer.site b{color:var(--sub)}
   .sec-head{padding-bottom:12px;margin-bottom:18px}
   .sec-title{gap:8px}
   .hero h1{font-size:1.62rem}
+  .hero-when{margin-top:14px;padding:9px 12px;gap:5px 8px;font-size:.86rem;border-left-width:3px}
+  .hero-when .wk{font-size:.64rem}
   .g2,.g3,.g4{grid-template-columns:1fr}
   .prompt{padding:14px 14px 16px;border-radius:13px}
   .prompt pre{font-size:.9rem;line-height:1.75}
@@ -399,6 +409,10 @@ footer.site b{color:var(--sub)}
       <span class="chip"><em>대상</em> 클로드 Pro 이상 결제자</span>
       <span class="chip"><em>준비</em> 노트북 + 앱 로그인</span>
       <span class="chip"><em>결과</em> 실물 파일 1개</span>
+    </div>
+    <div class="hero-when">
+      <span class="wk">일시·장소</span>
+      <span class="when-tx"><strong>2026. 12. 19(토)</strong> 오전 9:00~11:00 <span class="dot">·</span> 스타벅스 경기광주신현DT점</span>
     </div>
   </div>
 </section>
