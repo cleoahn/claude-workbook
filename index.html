@@ -136,6 +136,11 @@ main{max-width:var(--maxw);margin:0 auto;padding:22px 18px 40px}
   background:var(--acc-soft);border-radius:6px;padding:.22em .55em;line-height:1.2;white-space:nowrap}
 .hero-when strong{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
 .hero-when .dot{color:var(--muted);font-weight:700}
+.hero-note{display:flex;align-items:flex-start;gap:8px;margin:14px 0 0;font-size:.9rem;line-height:1.6;
+  color:var(--sub);letter-spacing:-.01em}
+.hero-note .ok{flex:none;width:17px;height:17px;margin-top:.2em;border-radius:50%;background:var(--green);
+  color:#fff;font-size:.6rem;font-weight:800;display:grid;place-items:center}
+.hero-note b{color:var(--ink);font-weight:800}
 
 /* ---------- section head ---------- */
 .sec-head{border-bottom:1.5px solid var(--ink);padding-bottom:16px;margin-bottom:26px}
@@ -356,6 +361,8 @@ footer.site b{color:var(--sub)}
   .sec{border:0;box-shadow:none;padding:0;margin:0 0 18pt;break-inside:auto}
   .sec-head{break-after:avoid}
   .hero{background:#fff}
+  .hero-badge{background:#C0562F!important;color:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .hero-note .ok{background:#3F6B52!important;color:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .blob{display:none}
   .prompt{background:#fff;border:1.2pt solid #C0562F;box-shadow:none;break-inside:avoid}
   .prompt pre,.prompt .ph,.prompt-foot,.prompt-foot b{color:#221F1B}
@@ -419,6 +426,7 @@ footer.site b{color:var(--sub)}
       <span class="wk">일시·장소</span>
       <span class="when-tx"><strong>2026. 12. 19(토)</strong> 오전 9:00~11:00 <span class="dot">·</span> 슬로웨이커피 분당서현점</span>
     </div>
+    <p class="hero-note"><span class="ok" aria-hidden="true">✓</span><span>어려운 코딩 없이 한국어로 대화만 할 줄 아시면 <b>왕초보도 충분히</b> 따라오실 수 있어요.</span></p>
   </div>
 </section>
 
